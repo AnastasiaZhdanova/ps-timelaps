@@ -1,0 +1,6 @@
+node_modules/
+spike/results/*.jsonl
+spike/results/frames*/
+spike/results/*.mp4
+dist/
+*.log

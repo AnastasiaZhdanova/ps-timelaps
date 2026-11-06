@@ -1,0 +1,13 @@
+{
+  "name": "ps-tl-probe-server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Phase 0 spike: localhost WebSocket logger for the PS probe panel",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

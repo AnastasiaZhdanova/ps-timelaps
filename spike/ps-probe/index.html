@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font: 11px system-ui, sans-serif; color: #ddd; padding: 6px; }
+    h3 { margin: 8px 0 4px; font-size: 11px; text-transform: uppercase; color: #9cf; }
+    .row { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 4px; }
+    button { font-size: 11px; padding: 3px 6px; }
+    #status { margin-bottom: 6px; }
+    #log { height: 220px; overflow-y: scroll; background: #1e1e1e; padding: 4px;
+           font-family: Consolas, monospace; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="status">server: connecting…</div>
+
+  <h3>S1 events</h3>
+  <div class="row">
+    <button id="s1-start">Start listening</button>
+    <button id="s1-stop">Stop</button>
+    <button id="s1-mark">Mark step</button>
+  </div>
+
+  <h3>S2 snapshots</h3>
+  <div class="row">
+    <button id="s2-docs">Create test docs</button>
+    <button id="s2-bench">Bench active doc (50x)</button>
+    <button id="s2-paint">Paint test 60 s</button>
+    <button id="s2-side">Side-effect check</button>
+  </div>
+
+  <h3>S3 view</h3>
+  <div class="row">
+    <button id="s3-probe">Probe view props</button>
+    <button id="s3-poll">Poll 15 Hz 60 s</button>
+  </div>
+
+  <h3>S4 bridge</h3>
+  <div class="row">
+    <button id="s4-tput">Throughput</button>
+    <button id="s4-disc">Read discovery file</button>
+    <button id="s4-launch">Launch server .cmd</button>
+  </div>
+
+  <div class="row"><button id="clear">Clear log</button></div>
+  <div id="log"></div>
+  <script src="main.js"></script>
+</body>
+</html>
